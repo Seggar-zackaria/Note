@@ -1,0 +1,29 @@
+{
+  "name": "zakar/learningphp",
+  "authors": [
+    {
+      "name": "Seggar-zackaria",
+      "email": "zakari0002@gmail.com"
+    }
+  ],
+  "require": {
+    "illuminate/collections": "^12.28",
+    "ext-exif": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "Core/",
+      "HTTP\\": "Http/",
+      "Tests\\": "tests/",
+      "App\\": "App/"
+    }
+  },
+  "require-dev": {
+    "pestphp/pest": "^3.8"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}
